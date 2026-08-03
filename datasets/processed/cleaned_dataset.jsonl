@@ -1,0 +1,5 @@
+{"instruction": "Translate 'Hello' to French.", "response": "Bonjour."}
+{"instruction": "What is machine learning?", "response": "Machine learning is a field of AI where systems learn patterns from data instead of being explicitly programmed."}
+{"instruction": "Summarize: The Earth revolves around the Sun.", "response": "The Earth orbits the Sun."}
+{"instruction": "Write a polite email requesting a meeting.", "response": "Dear Sir/Madam,\nI hope you are well. I would like to request a meeting at your earliest convenience.\nKind regards,"}
+{"instruction": "Classify the sentiment: I absolutely love this phone!", "response": "Positive"}
