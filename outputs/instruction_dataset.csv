@@ -1,0 +1,8 @@
+instruction,response
+Translate 'Hello' to French.,Bonjour.
+What is machine learning?,Machine learning is a field of AI where systems learn patterns from data instead of being explicitly programmed.
+Summarize: The Earth revolves around the Sun.,The Earth orbits the Sun.
+Write a polite email requesting a meeting.,"Dear Sir/Madam,
+I hope you are well. I would like to request a meeting at your earliest convenience.
+Kind regards,"
+Classify the sentiment: I absolutely love this phone!,Positive
